@@ -1,1 +1,152 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082b78">
+<meta name="description" content="Explore featured apps, games, shopping and survey offers. Check each offer's country and eligibility before participating.">
+<title>Worldwide Offers 2027 | Discover Offers Around the World</title>
+<style>
+:root{--navy:#06266d;--blue:#0752b9;--red:#e71920;--yellow:#ffe600;--ink:#101b3b;--muted:#536078}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:linear-gradient(180deg,#dcecff 0,#f5f9ff 380px,#e8f2ff 100%);line-height:1.35}
+a{color:inherit}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 30%,#168de4 0 7%,transparent 7.5%),linear-gradient(120deg,#061c59,#064bb1 65%,#087bd0);color:#fff;padding:34px 18px 50px;text-align:center;border-bottom:7px solid #fff}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;border:2px solid #6bc7ff;opacity:.3}
+.hero:before{width:230px;height:230px;left:-95px;top:-115px}.hero:after{width:180px;height:180px;right:-70px;bottom:-100px}
+.hero-inner{max-width:1100px;margin:auto;position:relative;z-index:1}
+.globe{font-size:clamp(42px,7vw,76px);vertical-align:middle;margin-right:12px}
+h1{display:inline-block;margin:0;font-size:clamp(34px,6vw,66px);line-height:1.05;font-weight:900;letter-spacing:-1.5px;text-shadow:0 3px 0 #001c52}
+h1 span{color:var(--yellow)}
+.tagline{font-size:clamp(17px,2.7vw,27px);font-weight:700;font-style:italic;margin:12px 0 0}
+.tagline b{color:var(--yellow)}
+.ribbon{max-width:920px;margin:-23px auto 28px;position:relative;z-index:2;background:linear-gradient(#fff36a,#ffd500);border:4px solid #fff;border-radius:18px;box-shadow:0 7px 18px #082b7830;padding:13px 16px;text-align:center;color:#10152c;font-size:clamp(19px,3vw,29px);font-weight:900;transform:rotate(-.5deg)}
+.ribbon small{display:block;font-size:clamp(14px,2vw,20px);margin-top:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 34px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:#fff;border:2px solid #b9d8ff;border-radius:22px;padding:12px;box-shadow:0 5px 15px #123e7820, inset 0 0 0 3px #f2f8ff;display:flex;flex-direction:column;min-width:0;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 22px #123e7830}
+.country{align-self:flex-start;background:linear-gradient(90deg,#fff 0 34%,#0b3d99 34%);border-radius:7px;overflow:hidden;display:flex;align-items:center;color:white;font-weight:900;font-size:19px;min-height:39px;padding-right:13px;box-shadow:0 2px 5px #0002}
+.flag{font-size:30px;line-height:1;padding:3px 8px;background:#fff;margin-right:8px}
+.card h2{font-size:clamp(17px,1.8vw,23px);line-height:1.12;text-align:center;margin:15px 2px 10px;min-height:54px;font-weight:900}
+.art{height:126px;border-radius:17px;display:flex;align-items:center;justify-content:center;font-size:75px;margin:0 2px 10px;background:linear-gradient(145deg,#e9f4ff,#b9d8ff);box-shadow:inset 0 0 0 1px #d4e6ff}
+.art.bible{background:linear-gradient(145deg,#ff4ca2,#c90069);color:white}
+.art.cash{background:linear-gradient(145deg,#00e35c,#00a83d);color:white;font-size:82px;font-weight:900}
+.art.nike{background:#050505;color:white;font-size:66px;font-weight:900;font-style:italic}
+.art.games{background:linear-gradient(145deg,#25106c,#a72cff)}
+.art.hr{background:linear-gradient(145deg,#e8f5ff,#8fcaff)}
+.art.browser{background:linear-gradient(145deg,#361078,#8d4be8)}
+.art.ball{background:linear-gradient(145deg,#b7ee8d,#228c38)}
+.art.survey{background:linear-gradient(145deg,#d9efff,#85baff)}
+.desc{text-align:center;color:#1a2440;font-weight:600;font-size:15px;min-height:43px;margin:0 2px 10px}
+.cta{display:block;text-decoration:none;text-align:center;background:linear-gradient(#ff4a42,#d60008);border:1px solid #b50008;border-radius:30px;color:#fff;font-weight:900;font-size:20px;padding:11px 8px;margin-top:auto;box-shadow:0 4px 0 #a90008,0 5px 10px #0002}
+.cta:hover{filter:brightness(1.08)}
+.cta:focus-visible,.card:focus-within{outline:3px solid #ffcf00;outline-offset:3px}
+.platform{display:block;text-align:center;margin-top:9px;background:linear-gradient(#1465c9,#07317f);color:#fff;border-radius:13px;padding:10px 5px;font-size:14px;font-weight:800}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:25px 0 14px;background:#fff;border-radius:18px;padding:15px 10px;box-shadow:0 4px 14px #153c6e18}
+.feature{text-align:center;font-weight:900;font-size:clamp(14px,1.8vw,19px);padding:4px 8px}
+.feature+ .feature{border-left:1px solid #b8cce9}
+.feature span{font-size:27px;display:block;margin-bottom:4px}
+.notice{background:#092e80;color:#fff;border-radius:15px;padding:16px 18px;box-shadow:0 4px 12px #123e7820}
+.notice strong{display:block;color:#ffe500;font-size:18px;margin-bottom:4px}
+.notice p{margin:0;font-size:14px}
+.bottom{text-align:center;color:#fff;background:linear-gradient(120deg,#08245e,#0758bd);padding:22px 15px;margin-top:25px}
+.bottom strong{font-size:clamp(22px,3vw,32px);color:#ffed00}
+.bottom p{margin:6px 0 0}
+footer{text-align:center;color:#e7efff;background:#061b4b;padding:15px;font-size:12px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card h2{font-size:20px}.art{height:120px}}
+@media(max-width:430px){.hero{padding:27px 12px 42px}.grid{gap:9px}.wrap{padding-left:9px;padding-right:9px}.card{padding:8px;border-radius:16px}.country{font-size:15px;min-height:32px}.flag{font-size:24px;padding:3px 5px;margin-right:5px}.card h2{font-size:16px;min-height:55px;margin:11px 0 7px}.art{height:94px;font-size:57px;border-radius:12px}.desc{font-size:12px;min-height:48px}.cta{font-size:16px;padding:9px 4px}.platform{font-size:11px;padding:8px 2px}.features{padding:10px 3px}.feature{font-size:12px;padding:2px}.feature span{font-size:22px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div><span class="globe">🌐</span><h1>Worldwide Offers <span>2027</span></h1></div>
+    <p class="tagline">Discover Exciting <b>Offers Around the World!</b></p>
+  </div>
+</header>
+<div class="ribbon">Get Amazing Apps, Rewards &amp; Special Offers!<small>Choose an offer below and check if you’re eligible.</small></div>
+<main class="wrap">
+  <section class="grid" aria-label="Featured offers">
+    <article class="card">
+      <div class="country"><span class="flag">🇺🇸</span>USA</div>
+      <h2>Get the Women’s Bible App Now!</h2>
+      <div class="art bible" aria-hidden="true">📖</div>
+      <p class="desc">Download now to get started.</p>
+      <a class="cta" href="https://singingfiles.com/show.php?l=0&amp;u=2567630&amp;id=75529" target="_blank" rel="nofollow sponsored noopener">⬇ View Offer</a>
+      <span class="platform">🤖 Android Mobile Install</span>
+    </article>
+    <article class="card">
+      <div class="country"><span class="flag">🇺🇸</span>USA</div>
+      <h2>Get a $1000 Cash App Gift Card!</h2>
+      <div class="art cash" aria-hidden="true">$</div>
+      <p class="desc">Enter your information for a chance to win.</p>
+      <a class="cta" href="https://tundrafile.com/show.php?l=0&amp;u=2567630&amp;id=75526" target="_blank" rel="nofollow sponsored noopener">⬇ View Offer</a>
+      <span class="platform"> iOS · Email / ZIP Submit</span>
+    </article>
+    <article class="card">
+      <div class="country"><span class="flag">🇺🇸</span>USA</div>
+      <h2>Get $100 to Spend on Nike!</h2>
+      <div class="art nike" aria-hidden="true">✓</div>
+      <p class="desc">Enter your information for a chance to win.</p>
+      <a class="cta" href="https://tundrafile.com/show.php?l=0&amp;u=2567630&amp;id=75218" target="_blank" rel="nofollow sponsored noopener">⬇ View Offer</a>
+      <span class="platform">🤖 Android · Email / ZIP Submit</span>
+    </article>
+    <article class="card">
+      <div class="country"><span class="flag">🇺🇸</span>USA</div>
+      <h2>Play Games and Earn!</h2>
+      <div class="art games" aria-hidden="true">🎮</div>
+      <p class="desc">Try sponsored games and unlock fun rewards.</p>
+      <a class="cta" href="https://playabledownload.com/show.php?l=0&amp;u=2567630&amp;id=76123" target="_blank" rel="nofollow sponsored noopener">⬇ View Offer</a>
+      <span class="platform">▣ Desktop &amp; Mobile Install</span>
+    </article>
+    <article class="card">
+      <div class="country"><span class="flag">🇭🇷</span>HR</div>
+      <h2>Preuzmite najbolji sadržaj odmah!</h2>
+      <div class="art hr" aria-hidden="true">📱</div>
+      <p class="desc">Unesite svoj broj mobitela sada da biste započeli.</p>
+      <a class="cta" href="https://singingfiles.com/show.php?l=0&amp;u=2567630&amp;id=75329" target="_blank" rel="nofollow sponsored noopener">⬇ View Offer</a>
+      <span class="platform"> iOS · PIN Submit</span>
+    </article>
+    <article class="card">
+      <div class="country"><span class="flag">🇦🇺</span>AU</div>
+      <h2>Get the Latest Gaming Browser Now!</h2>
+      <div class="art browser" aria-hidden="true">🎮</div>
+      <p class="desc">Enter your information now to get started.</p>
+      <a class="cta" href="https://singingfiles.com/show.php?l=0&amp;u=2567630&amp;id=39688" target="_blank" rel="nofollow sponsored noopener">⬇ View Offer</a>
+      <span class="platform">▣ Desktop · Email / ZIP Submit</span>
+    </article>
+    <article class="card">
+      <div class="country"><span class="flag">🇧🇴</span>BO</div>
+      <h2>¡Marca dos goles ahora!</h2>
+      <div class="art ball" aria-hidden="true">⚽</div>
+      <p class="desc">Ingresa tus datos ahora para comenzar.</p>
+      <a class="cta" href="https://singingfiles.com/show.php?l=0&amp;u=2567630&amp;id=75181" target="_blank" rel="nofollow sponsored noopener">⬇ View Offer</a>
+      <span class="platform"> iOS · Email / ZIP Submit</span>
+    </article>
+    <article class="card">
+      <div class="country"><span class="flag">🇨🇭</span>CH</div>
+      <h2>Svara på enkäter och tjäna pengar!</h2>
+      <div class="art survey" aria-hidden="true">📋</div>
+      <p class="desc">Registriere dich, bestätige dein Konto und schliesse 2 Umfragen ab!</p>
+      <a class="cta" href="https://singingfiles.com/show.php?l=0&amp;u=2567630&amp;id=76192" target="_blank" rel="nofollow sponsored noopener">⬇ View Offer</a>
+      <span class="platform">✉ Email / ZIP Submit</span>
+    </article>
+  </section>
+  <section class="features" aria-label="Offer information">
+    <div class="feature"><span>🛡️</span>Review Offer Terms</div>
+    <div class="feature"><span>⚡</span>Quick &amp; Easy Steps</div>
+    <div class="feature"><span>🎁</span>Explore Rewards</div>
+  </section>
+  <aside class="notice">
+    <strong>ⓘ Important Information</strong>
+    <p>Offers are provided by third-party partners and may have country, device, age, or other eligibility requirements. Rewards are not guaranteed. Some offers require personal information or completion of specific steps. Review the official terms and privacy policy on the offer page before participating. This website does not guarantee prizes or earnings.</p>
+  </aside>
+</main>
+<section class="bottom">
+  <strong>Explore Offers &amp; Get Started!</strong>
+  <p>Choose an offer that matches your location and device.</p>
+</section>
+<footer>© 2027 Worldwide Offers. Independent promotional offer directory. All trademarks belong to their respective owners.</footer>
+</body>
+</html>
